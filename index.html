@@ -242,6 +242,12 @@ article td code { overflow-wrap: anywhere; }
 .bl-tools .bl-open .bl-btn, .bl-tools .bl-open .bl-btn span { color: #fff; }  /* over .bl-list a and .bl-list span */
 .bl-tools .bl-open .bl-btn span { font-size: inherit; }
 .bl-tools .bl-open .bl-btn { display: inline-flex; gap: 6px; padding: 0 20px; }
+.bl-art .bl-open { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }  /* Play, then View code beside it */
+@media (min-width: 960px) { .bl-art .bl-open { flex-direction: column; align-items: flex-start; } }  /* three in a row: too narrow for both on one line, so under it, alike on every card */
+.bl-art .bl-open .bl-code { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: none; color: var(--ink); font-weight: 600; text-decoration: none; }  /* each piece's own repo, quieter than Play */
+.bl-art .bl-open .bl-code:hover { border-color: var(--ink); }
+.bl-art .bl-open .bl-code span { color: inherit; font-size: inherit; } .bl-art .bl-open .bl-code .vz-gitmark { width: 18px; height: 18px; fill: currentColor; }
 .bl-grid li { padding: 16px 18px; display: flex; flex-direction: column; overflow: hidden; }
 /* the post's hero print across the top of its card, edge to edge, an ink line under it (BLOG_SOP P11) */
 .bl-grid .bl-pic { display: block; width: calc(100% + 36px); max-width: none; height: auto; aspect-ratio: 3 / 1; object-fit: cover;
@@ -645,4 +651,4 @@ article h2 { scroll-margin-top: 76px; }
 <main><h1 class="sr-only">Alice's Paper Wonderland</h1>
 <div id="wonderland" style="position:fixed;inset:0"></div></main>
 <noscript><p style="color:#fff0d6;padding:24px">This game needs JavaScript. <a href="https://agentclassroom.dev/art" style="color:#ffd27a">Back to Art</a></p></noscript>
-<script type="module" src="./wonderland/wonderland.js?v=ee48a862cb"></script></body></html>
+<script type="module" src="./wonderland/wonderland.js?v=8cb0a9f33d"></script></body></html>

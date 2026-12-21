@@ -6,6 +6,13 @@ Walk Alice through a world of folded paper that rises around her as she goes. Fo
 
 **[▶ Play it at agentclassroom.dev/art/paper-wonderland](https://agentclassroom.dev/art/paper-wonderland)**: free, no sign-in, nothing to install.
 
+## See it
+
+<table>
+<tr><td width="50%" align="center" valign="top"><img src="docs/door.webp" alt="Alice stands at a keyhole door, it opens, and its scene from the book comes up"><br><b>Open a door</b>: a scene from the book behind each</td><td width="50%" align="center" valign="top"><img src="docs/lands.webp" alt="A moment in each of the five lands"><br><b>Five lands</b>, five doors in each</td></tr>
+<tr><td width="50%" align="center" valign="top"><img src="docs/map.webp" alt="The Map shows where she has been, then the Album of scenes found"><br><b>Map and Album</b>: where you've been, what you've found</td><td width="50%" align="center" valign="top"><img src="docs/phone.webp" alt="On a phone, the thumb stick walks Alice up the path" width="180"><br><b>On a phone</b>: a thumb stick, or tap where to go</td></tr>
+</table>
+
 ## What you can do
 
 - **Walk**: W A S D or the arrow keys, click or tap where to go, or use the thumb stick on a phone.
@@ -59,6 +66,7 @@ Opening `index.html` straight from disk won't work, because browsers block JavaS
 | `wonderland/textures/` | The paper |
 | `wonderland/music/` | The music list |
 | `site/` | The icons the page shares with the rest of the site |
+| `docs/` | The clips in this README, recorded from the page as it plays |
 
 ## Credits and license
 
