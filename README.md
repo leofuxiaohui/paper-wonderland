@@ -1,6 +1,6 @@
 # Alice's Paper Wonderland
 
-Walk Alice through a world of folded paper that rises around her as she goes. Follow the roads, collect tokens, find the 25 doors to scenes from the book and fill your album.
+Walk Alice through a world of folded paper that rises around her as she goes. Follow the roads, collect tokens, open 25 doors, each with a picture and a line from the book, and fill your album.
 
 ![Alice walks a papercut path while paper trees and a river stand up around her](docs/demo.webp)
 
@@ -9,14 +9,14 @@ Walk Alice through a world of folded paper that rises around her as she goes. Fo
 ## See it
 
 <table>
-<tr><td width="50%" align="center" valign="top"><img src="docs/door.webp" alt="Alice stands at a keyhole door, it opens, and its scene from the book comes up"><br><b>Open a door</b>: a scene from the book behind each</td><td width="50%" align="center" valign="top"><img src="docs/lands.webp" alt="A moment in each of the five lands"><br><b>Five lands</b>, five doors in each</td></tr>
+<tr><td width="50%" align="center" valign="top"><img src="docs/door.webp" alt="Alice stands at a keyhole door, it opens, and its picture and line from the book come up"><br><b>Open a door</b>: a picture and a line from the book behind each</td><td width="50%" align="center" valign="top"><img src="docs/lands.webp" alt="A moment in each of the five lands"><br><b>Five lands</b>, five doors in each</td></tr>
 <tr><td width="50%" align="center" valign="top"><img src="docs/map.webp" alt="The Map shows where she has been, then the Album of scenes found"><br><b>Map and Album</b>: where you've been, what you've found</td><td width="50%" align="center" valign="top"><img src="docs/phone.webp" alt="On a phone, the thumb stick walks Alice up the path" width="180"><br><b>On a phone</b>: a thumb stick, or tap where to go</td></tr>
 </table>
 
 ## What you can do
 
 - **Walk**: W A S D or the arrow keys, click or tap where to go, or use the thumb stick on a phone.
-- **Find the doors**: 25 keyhole doors, five in each land. Each opens a scene from *Alice's Adventures in Wonderland*, and the **Album** keeps the ones you've found. Save a scene's picture to keep it.
+- **Find the doors**: 25 keyhole doors, five in each land. Each opens a new picture with a line from *Alice's Adventures in Wonderland*, and the **Album** keeps the ones you've found. Save a scene's picture to keep it.
 - **Find your way**: the **Map** shows where you've been and names each land by its doors, and a chip points to the next door.
 - **Listen**: pick a track from the **Music** list.
 - Your progress stays in your browser, and nothing is sent anywhere.
@@ -33,7 +33,7 @@ flowchart TD
     engine --> world["world<br/>an endless page,<br/>built by wave function collapse"]
     world --> fold["fold<br/>each paper flap springs<br/>up as Alice comes near"]
     world --> doors["doors<br/>25 doors on the roads"]
-    doors --> scenes[("wonderland/scenes/<br/>the book's scenes")]
+    doors --> scenes[("wonderland/scenes/<br/>25 pictures")]
     engine --> player["player<br/>keys, tap, stick"]
     engine --> render["render<br/>lights, day and night,<br/>water, paper colors"]
     engine --> audio["audio<br/>music and paper sounds"]
